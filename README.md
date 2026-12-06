@@ -7,7 +7,7 @@ This repository contains the codebase for Debiasing DPO, introduced in our paper
 To run debiasing_dpo, which combines DPO (using the model’s self-generated chosen and rejected reasoning pairs for a spurious context–query pair) and SFT (using the query along with human-provided ground-truth evaluation scores), use the following command:
 
 ```
-openrlhf.cli.train_dpo \
+openrlhf.cli.train_dpo_capability \ # run train_dpo for standard dpo
    --save_path  \
    --save_steps -1 \
    --logging_steps 1 \
